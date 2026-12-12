@@ -8,6 +8,8 @@
 
 ---
 
+move to https://github.com/TerakomariGandesblood/my-crates
+
 OpenCC bindings for Rust
 
 ## Platform
