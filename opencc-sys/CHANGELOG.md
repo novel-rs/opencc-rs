@@ -14,6 +14,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.1+1.4.1](https://github.com/novel-rs/opencc-rs/compare/opencc-sys-v0.6.0+1.4.1...opencc-sys-v0.6.1+1.4.1) - 2026-12-12
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- update README.md
+
 ## [0.6.0+1.4.1](https://github.com/novel-rs/opencc-rs/compare/opencc-sys-v0.5.2+1.4.1...opencc-sys-v0.6.0+1.4.1) - 2026-11-04
 
 ### <!-- 7 -->⚙️ Miscellaneous Tasks
